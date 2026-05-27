@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>后台管理 - 鑫安商贸</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="admin">
+
+  <div class="admin-layout">
+    <!-- 侧边栏 -->
+    <aside class="admin-sidebar">
+      <div class="admin-logo">
+        <h2>鑫安商贸</h2>
+        <p>后台管理系统</p>
+      </div>
+      <nav class="admin-nav">
+        <a href="#" data-section="dashboard" class="active">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="3" y="3" width="7" height="7"/>
+            <rect x="14" y="3" width="7" height="7"/>
+            <rect x="14" y="14" width="7" height="7"/>
+            <rect x="3" y="14" width="7" height="7"/>
+          </svg>
+          控制面板
+        </a>
+        <a href="#" data-section="products">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/>
+            <line x1="7" y1="7" x2="7.01" y2="7"/>
+          </svg>
+          产品管理
+        </a>
+        <a href="#" data-section="categories">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="8" y1="6" x2="21" y2="6"/>
+            <line x1="8" y1="12" x2="21" y2="12"/>
+            <line x1="8" y1="18" x2="21" y2="18"/>
+            <line x1="3" y1="6" x2="3.01" y2="6"/>
+            <line x1="3" y1="12" x2="3.01" y2="12"/>
+            <line x1="3" y1="18" x2="3.01" y2="18"/>
+          </svg>
+          分类管理
+        </a>
+        <a href="#" data-section="config">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="3"/>
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+          </svg>
+          网站配置
+        </a>
+        <a href="#" data-section="data">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+          数据管理
+        </a>
+        <a href="index.html" target="_blank">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+            <polyline points="15 3 21 3 21 9"/>
+            <line x1="10" y1="14" x2="21" y2="3"/>
+          </svg>
+          查看网站
+        </a>
+      </nav>
+    </aside>
+
+    <!-- 主内容区 -->
+    <main class="admin-main">
+      <!-- 控制面板 -->
+      <div class="admin-section" id="dashboard" style="display: block;">
+        <div class="admin-header">
+          <h1>控制面板</h1>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-card-header">
+              <div class="stat-card-icon orange">📦</div>
+            </div>
+            <h4 id="stat-products">0</h4>
+            <p>产品总数</p>
+          </div>
+          <div class="stat-card">
+            <div class="stat-card-header">
+              <div class="stat-card-icon blue">📁</div>
+            </div>
+            <h4 id="stat-categories">0</h4>
+            <p>产品分类</p>
+          </div>
+          <div class="stat-card">
+            <div class="stat-card-header">
+              <div class="stat-card-icon green">🔥</div>
+            </div>
+            <h4 id="stat-hot">0</h4>
+            <p>热销产品</p>
+          </div>
+          <div class="stat-card">
+            <div class="stat-card-header">
+              <div class="stat-card-icon purple">✨</div>
+            </div>
+            <h4 id="stat-new">0</h4>
+            <p>新品推荐</p>
+          </div>
+        </div>
+
+        <div class="admin-card">
+          <h3>快速操作</h3>
+          <div style="display: flex; gap: 15px; flex-wrap: wrap;">
+            <button class="btn-primary" onclick="document.querySelector('[data-section=products]').click()">添加产品</button>
+            <button class="btn-outline" onclick="document.querySelector('[data-section=categories]').click()">管理分类</button>
+            <button class="btn-outline" onclick="document.querySelector('[data-section=config]').click()">修改配置</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 产品管理 -->
+      <div class="admin-section" id="products" style="display: none;">
+        <div class="admin-header">
+          <h1>产品管理</h1>
+          <button class="btn-primary" onclick="clearProductForm()">+ 添加产品</button>
+        </div>
+
+        <div class="admin-card">
+          <h3>产品列表</h3>
+          <table class="admin-table">
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>产品名称</th>
+                <th>分类</th>
+                <th>价格</th>
+                <th>标签</th>
+                <th>操作</th>
+              </tr>
+            </thead>
+            <tbody id="products-tbody">
+              <!-- 动态渲染 -->
+            </tbody>
+          </table>
+        </div>
+
+        <div class="admin-card" id="product-form-section">
+          <h3>添加/编辑产品</h3>
+          <form id="product-form">
+            <input type="hidden" id="product-id">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="product-name">产品名称 *</label>
+                <input type="text" id="product-name" class="form-control" required>
+              </div>
+              <div class="form-group">
+                <label for="product-category">产品分类 *</label>
+                <select id="product-category" class="form-control" required>
+                  <option value="">请选择分类</option>
+                  <option value="chips">膨化食品</option>
+                  <option value="spicy">辣条类</option>
+                  <option value="jelly">果冻糖果</option>
+                  <option value="gift">礼盒专区</option>
+                  <option value="nostalgic">怀旧零食</option>
+                  <option value="trending">网红新品</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="product-price">价格</label>
+                <input type="text" id="product-price" class="form-control" placeholder="如：面议">
+              </div>
+              <div class="form-group">
+                <label for="product-minOrder">起批量</label>
+                <input type="text" id="product-minOrder" class="form-control" placeholder="如：100箱起批">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="product-description">产品描述</label>
+              <textarea id="product-description" class="form-control" rows="3"></textarea>
+            </div>
+            <div class="form-group">
+              <label for="product-features">产品特点（每行一个）</label>
+              <textarea id="product-features" class="form-control" rows="3" placeholder="特点1&#10;特点2&#10;特点3"></textarea>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>
+                  <input type="checkbox" id="product-isHot"> 设为热销产品
+                </label>
+              </div>
+              <div class="form-group">
+                <label>
+                  <input type="checkbox" id="product-isNew"> 设为新品推荐
+                </label>
+              </div>
+            </div>
+            <div style="display: flex; gap: 15px;">
+              <button type="submit" class="btn-primary">保存产品</button>
+              <button type="button" class="btn-outline" onclick="clearProductForm()">清空表单</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- 分类管理 -->
+      <div class="admin-section" id="categories" style="display: none;">
+        <div class="admin-header">
+          <h1>分类管理</h1>
+        </div>
+
+        <div class="admin-card">
+          <h3>分类列表</h3>
+          <table class="admin-table">
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>分类名称</th>
+                <th>描述</th>
+                <th>操作</th>
+              </tr>
+            </thead>
+            <tbody id="categories-tbody">
+              <!-- 动态渲染 -->
+            </tbody>
+          </table>
+        </div>
+
+        <div class="admin-card" id="category-form-section">
+          <h3>添加/编辑分类</h3>
+          <form id="category-form">
+            <input type="hidden" id="category-id">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="category-newId">分类ID *</label>
+                <input type="text" id="category-newId" class="form-control" required placeholder="如：chips">
+              </div>
+              <div class="form-group">
+                <label for="category-name">分类名称 *</label>
+                <input type="text" id="category-name" class="form-control" required placeholder="如：膨化食品">
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="category-icon">图标（Emoji）</label>
+                <input type="text" id="category-icon" class="form-control" placeholder="如：🍿">
+              </div>
+              <div class="form-group">
+                <label for="category-description">描述</label>
+                <input type="text" id="category-description" class="form-control" placeholder="简短描述">
+              </div>
+            </div>
+            <div style="display: flex; gap: 15px;">
+              <button type="submit" class="btn-primary">保存分类</button>
+              <button type="button" class="btn-outline" onclick="clearCategoryForm()">清空表单</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- 网站配置 -->
+      <div class="admin-section" id="config" style="display: none;">
+        <div class="admin-header">
+          <h1>网站配置</h1>
+        </div>
+
+        <div class="admin-card">
+          <h3>基本信息</h3>
+          <form id="config-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="config-siteName">网站名称</label>
+                <input type="text" id="config-siteName" class="form-control">
+              </div>
+              <div class="form-group">
+                <label for="config-siteSubtitle">网站副标题</label>
+                <input type="text" id="config-siteSubtitle" class="form-control">
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="config-phone">联系电话</label>
+                <input type="text" id="config-phone" class="form-control">
+              </div>
+              <div class="form-group">
+                <label for="config-wechat">微信号</label>
+                <input type="text" id="config-wechat" class="form-control">
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="config-email">邮箱</label>
+                <input type="email" id="config-email" class="form-control">
+              </div>
+              <div class="form-group">
+                <label for="config-address">公司地址</label>
+                <input type="text" id="config-address" class="form-control">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="config-aboutText">关于我们</label>
+              <textarea id="config-aboutText" class="form-control" rows="4"></textarea>
+            </div>
+            <button type="submit" class="btn-primary">保存配置</button>
+          </form>
+        </div>
+
+        <div class="admin-card">
+          <h3>Banner管理</h3>
+          <div class="upload-area">
+            <div class="upload-icon">🖼️</div>
+            <p>点击或拖拽上传Banner图片</p>
+            <p><span>支持 JPG、PNG 格式</span></p>
+          </div>
+          <div class="image-preview">
+            <div class="preview-item">
+              <div style="width:100%;height:100%;background:linear-gradient(135deg,#FFE5B4,#FFD700);display:flex;align-items:center;justify-content:center;font-size:30px;">🖼️</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="admin-card">
+          <h3>微信二维码</h3>
+          <div class="upload-area">
+            <div class="upload-icon">📱</div>
+            <p>点击或拖拽上传微信二维码</p>
+            <p><span>支持 JPG、PNG 格式</span></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 数据管理 -->
+      <div class="admin-section" id="data" style="display: none;">
+        <div class="admin-header">
+          <h1>数据管理</h1>
+        </div>
+
+        <div class="admin-card">
+          <h3>数据导出</h3>
+          <p style="margin-bottom: 20px; color: var(--gray-600);">导出所有数据为JSON文件，可用于备份或迁移。</p>
+          <button class="btn-primary" onclick="exportData()">导出数据</button>
+        </div>
+
+        <div class="admin-card">
+          <h3>数据导入</h3>
+          <p style="margin-bottom: 20px; color: var(--gray-600);">导入JSON数据文件，将覆盖现有数据。</p>
+          <input type="file" id="import-file" accept=".json" style="display: none;" onchange="importData(event)">
+          <button class="btn-outline" onclick="document.getElementById('import-file').click()">选择文件导入</button>
+        </div>
+
+        <div class="admin-card">
+          <h3>重置数据</h3>
+          <p style="margin-bottom: 20px; color: var(--gray-600);">清除所有自定义数据，恢复到初始状态。</p>
+          <button class="btn-delete" onclick="if(confirm('确定要重置所有数据吗？此操作不可恢复。')){localStorage.removeItem('xinan_admin_data');location.reload();}">重置数据</button>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/admin.js"></script>
+</body>
+</html>

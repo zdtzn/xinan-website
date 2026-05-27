@@ -1,0 +1,44 @@
+[
+  {
+    "id": "chips",
+    "name": "膨化食品",
+    "icon": "🍿",
+    "description": "薯片、虾条、爆米花等经典膨化零食",
+    "image": "images/products/chips.jpg"
+  },
+  {
+    "id": "spicy",
+    "name": "辣条类",
+    "icon": "🌶️",
+    "description": "各种口味辣条、麻辣小食",
+    "image": "images/products/spicy.jpg"
+  },
+  {
+    "id": "jelly",
+    "name": "果冻糖果",
+    "icon": "🍬",
+    "description": "果冻、软糖、硬糖等甜蜜零食",
+    "image": "images/products/jelly.jpg"
+  },
+  {
+    "id": "gift",
+    "name": "礼盒专区",
+    "icon": "🎁",
+    "description": "精美礼盒装，送礼首选",
+    "image": "images/products/gift.jpg"
+  },
+  {
+    "id": "nostalgic",
+    "name": "怀旧零食",
+    "icon": "🕰️",
+    "description": "童年经典回忆零食",
+    "image": "images/products/nostalgic.jpg"
+  },
+  {
+    "id": "trending",
+    "name": "网红新品",
+    "icon": "🔥",
+    "description": "当下最火的网红零食",
+    "image": "images/products/trending.jpg"
+  }
+]

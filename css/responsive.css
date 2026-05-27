@@ -1,0 +1,370 @@
+/* 鑫安商贸 - 响应式样式 */
+
+/* 平板设备 */
+@media (max-width: 1024px) {
+  .categories-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .products-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .features-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* 移动设备 */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 15px;
+  }
+
+  /* 导航栏 */
+  .navbar .container {
+    height: 60px;
+  }
+
+  .nav-links {
+    display: none;
+    position: fixed;
+    top: 60px;
+    left: 0;
+    right: 0;
+    background: var(--white);
+    flex-direction: column;
+    padding: 20px;
+    box-shadow: var(--shadow-lg);
+    gap: 15px;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links a {
+    font-size: 16px;
+    padding: 10px 0;
+  }
+
+  .nav-contact {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: flex;
+  }
+
+  /* Banner */
+  .hero {
+    height: 350px;
+    margin-top: 60px;
+  }
+
+  .banner-content h1 {
+    font-size: 28px;
+  }
+
+  .banner-content p {
+    font-size: 14px;
+    margin-bottom: 20px;
+  }
+
+  .banner-btn {
+    padding: 10px 24px;
+    font-size: 14px;
+  }
+
+  .banner-arrow {
+    width: 35px;
+    height: 35px;
+  }
+
+  .banner-arrow svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  /* 区域 */
+  .section {
+    padding: 50px 0;
+  }
+
+  .section-header {
+    margin-bottom: 30px;
+  }
+
+  .section-header h2 {
+    font-size: 24px;
+  }
+
+  /* 分类 */
+  .categories-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+  }
+
+  .category-card {
+    padding: 20px 10px;
+  }
+
+  .category-icon {
+    font-size: 30px;
+    margin-bottom: 8px;
+  }
+
+  .category-card h3 {
+    font-size: 13px;
+  }
+
+  .category-card p {
+    display: none;
+  }
+
+  /* 产品 */
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+
+  .product-image {
+    height: 150px;
+  }
+
+  .product-info {
+    padding: 12px;
+  }
+
+  .product-info h3 {
+    font-size: 14px;
+  }
+
+  .product-price {
+    font-size: 16px;
+  }
+
+  .product-btn {
+    padding: 8px;
+    font-size: 12px;
+  }
+
+  /* 特色 */
+  .features-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .feature-card {
+    padding: 20px 15px;
+  }
+
+  .feature-icon {
+    width: 50px;
+    height: 50px;
+    font-size: 24px;
+    margin-bottom: 12px;
+  }
+
+  .feature-card h3 {
+    font-size: 15px;
+  }
+
+  .feature-card p {
+    font-size: 12px;
+  }
+
+  /* 关于 */
+  .about-text h3 {
+    font-size: 22px;
+  }
+
+  .about-stats {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+  }
+
+  .stat-number {
+    font-size: 24px;
+  }
+
+  .about-image {
+    height: 250px;
+  }
+
+  /* 联系 */
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  /* 页面头部 */
+  .page-header {
+    padding: 40px 0;
+  }
+
+  .page-header h1 {
+    font-size: 28px;
+  }
+
+  /* 筛选 */
+  .filter-bar {
+    gap: 8px;
+    padding: 20px 0;
+  }
+
+  .filter-btn {
+    padding: 6px 14px;
+    font-size: 12px;
+  }
+
+  /* 产品详情 */
+  .product-detail-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .product-gallery {
+    height: 300px;
+  }
+
+  .product-detail-info h1 {
+    font-size: 22px;
+  }
+
+  .product-actions {
+    flex-direction: column;
+  }
+
+  .features-list {
+    grid-template-columns: 1fr;
+  }
+
+  /* 后台 */
+  .admin-sidebar {
+    display: none;
+  }
+
+  .admin-main {
+    margin-left: 0;
+    padding: 20px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-table {
+    display: block;
+    overflow-x: auto;
+  }
+
+  .image-preview {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .stat-card {
+    padding: 15px;
+  }
+
+  .stat-card h4 {
+    font-size: 22px;
+  }
+}
+
+/* 小屏手机 */
+@media (max-width: 480px) {
+  .hero {
+    height: 280px;
+  }
+
+  .banner-content h1 {
+    font-size: 22px;
+  }
+
+  .categories-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .products-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .product-image {
+    height: 120px;
+  }
+
+  .about-stats {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+  }
+
+  .stat-number {
+    font-size: 20px;
+  }
+
+  .stat-label {
+    font-size: 11px;
+  }
+
+  .contact-section .section-header h2 {
+    font-size: 22px;
+  }
+
+  .modal {
+    padding: 25px;
+    margin: 15px;
+  }
+
+  .modal h3 {
+    font-size: 18px;
+  }
+
+  .modal-qrcode {
+    width: 150px;
+    height: 150px;
+  }
+}
+
+/* 暗色模式支持（可选） */
+@media (prefers-color-scheme: dark) {
+  /* 可以在这里添加暗色模式样式 */
+}
+
+/* 打印样式 */
+@media print {
+  .navbar,
+  .footer,
+  .banner-arrow,
+  .banner-dots,
+  .menu-toggle {
+    display: none !important;
+  }
+
+  .hero {
+    margin-top: 0;
+  }
+
+  .section {
+    page-break-inside: avoid;
+  }
+}

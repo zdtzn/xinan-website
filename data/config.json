@@ -1,0 +1,33 @@
+{
+  "siteName": "鑫安商贸",
+  "siteSubtitle": "休闲零食批发 · 品质之选",
+  "phone": "400-888-8888",
+  "wechat": "xinan_trade",
+  "email": "contact@xinan.com",
+  "address": "广东省广州市白云区食品批发市场A区88号",
+  "aboutText": "鑫安商贸成立于2015年，专注休闲零食批发领域十余年。我们与全国200+品牌建立战略合作，为客户提供膨化食品、辣条、果冻糖果、礼盒等全品类零食批发服务。品质保证，价格优惠，支持全国配送。",
+  "banners": [
+    {
+      "id": 1,
+      "title": "夏日零食狂欢",
+      "subtitle": "全场批发价低至3折起",
+      "image": "images/banner/banner1.jpg",
+      "link": "products.html"
+    },
+    {
+      "id": 2,
+      "title": "网红新品首发",
+      "subtitle": "2024爆款零食抢先拿货",
+      "image": "images/banner/banner2.jpg",
+      "link": "products.html?category=trending"
+    },
+    {
+      "id": 3,
+      "title": "礼盒专区",
+      "subtitle": "节日送礼首选 厂家直供",
+      "image": "images/banner/banner3.jpg",
+      "link": "products.html?category=gift"
+    }
+  ],
+  "qrcode": "images/qrcode/wechat.jpg"
+}

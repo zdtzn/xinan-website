@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>产品详情 - 鑫安商贸</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="product-detail">
+
+  <!-- 导航栏 -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">鑫</div>
+        <span>鑫安商贸</span>
+      </a>
+
+      <div class="nav-links">
+        <a href="index.html">首页</a>
+        <a href="products.html" class="active">产品中心</a>
+        <a href="products.html?category=chips">膨化食品</a>
+        <a href="products.html?category=spicy">辣条类</a>
+        <a href="products.html?category=gift">礼盒专区</a>
+        <a href="index.html#about">关于我们</a>
+        <a href="index.html#contact">联系方式</a>
+      </div>
+
+      <div class="nav-contact">
+        <div class="nav-phone">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span class="phone-number">400-888-8888</span>
+        </div>
+        <a href="index.html#contact" class="btn-primary">联系我们</a>
+      </div>
+
+      <button class="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- 产品详情 -->
+  <section class="product-detail">
+    <div class="container">
+      <div id="product-detail">
+        <!-- 动态渲染 -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 相关产品 -->
+  <section class="related-products">
+    <div class="container">
+      <div class="section-header">
+        <h2>相关推荐</h2>
+        <p>您可能还喜欢这些产品</p>
+        <div class="divider"></div>
+      </div>
+      <div class="products-grid" id="related-products">
+        <!-- 动态渲染 -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 页脚 -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2024 鑫安商贸 版权所有 | 专注休闲零食批发</p>
+    </div>
+  </footer>
+
+  <!-- 微信弹窗 -->
+  <div class="modal-overlay" id="wechat-modal">
+    <div class="modal">
+      <button class="modal-close">&times;</button>
+      <h3>微信咨询批发价</h3>
+      <p>扫描二维码添加微信，获取最新批发报价</p>
+      <div class="modal-qrcode">📱</div>
+      <p class="modal-tip">微信号：xinan_trade</p>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

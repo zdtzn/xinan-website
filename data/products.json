@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "黄金薯片大礼包",
+    "category": "chips",
+    "price": "面议",
+    "minOrder": "100箱起批",
+    "description": "精选优质土豆，采用低温真空油炸工艺，保留土豆原香。每片薯片金黄酥脆，口感绝佳。",
+    "features": ["低温真空油炸", "非油炸更健康", "多种口味可选", "大包装批发"],
+    "images": ["images/products/chips.jpg"],
+    "isHot": true,
+    "isNew": false
+  },
+  {
+    "id": 2,
+    "name": "麻辣王子辣条",
+    "category": "spicy",
+    "price": "面议",
+    "minOrder": "50箱起批",
+    "description": "正宗湖南风味，麻辣鲜香，越嚼越香。采用优质面粉和天然香料制作。",
+    "features": ["正宗湖南风味", "天然香料", "独立包装", "口感劲道"],
+    "images": ["images/products/spicy.jpg"],
+    "isHot": true,
+    "isNew": false
+  },
+  {
+    "id": 3,
+    "name": "果冻布丁组合装",
+    "category": "jelly",
+    "price": "面议",
+    "minOrder": "80箱起批",
+    "description": "Q弹爽滑的果冻布丁，多种水果口味，深受儿童和年轻人喜爱。",
+    "features": ["Q弹爽滑", "多种水果味", "儿童最爱", "礼盒装可选"],
+    "images": ["images/products/jelly.jpg"],
+    "isHot": true,
+    "isNew": true
+  },
+  {
+    "id": 4,
+    "name": "坚果礼盒豪华装",
+    "category": "gift",
+    "price": "面议",
+    "minOrder": "30箱起批",
+    "description": "精选六种优质坚果，精美礼盒包装，送礼体面大方。",
+    "features": ["六种坚果", "精美礼盒", "送礼首选", "品质保证"],
+    "images": ["images/products/gift.jpg"],
+    "isHot": false,
+    "isNew": true
+  },
+  {
+    "id": 5,
+    "name": "怀旧大礼包",
+    "category": "nostalgic",
+    "price": "面议",
+    "minOrder": "60箱起批",
+    "description": "汇集80、90后经典零食，唤起童年美好回忆。包含无花果丝、大大泡泡糖等经典款。",
+    "features": ["童年回忆", "经典口味", "混合装", "情怀之选"],
+    "images": ["images/products/nostalgic.jpg"],
+    "isHot": true,
+    "isNew": false
+  },
+  {
+    "id": 6,
+    "name": "网红芝士脆片",
+    "category": "trending",
+    "price": "面议",
+    "minOrder": "100箱起批",
+    "description": "抖音爆款芝士脆片，浓郁芝士香气，酥脆可口，年轻人疯狂追捧。",
+    "features": ["抖音爆款", "浓郁芝士", "酥脆可口", "年轻人最爱"],
+    "images": ["images/products/trending.jpg"],
+    "isHot": true,
+    "isNew": true
+  },
+  {
+    "id": 7,
+    "name": "虾条虾片组合",
+    "category": "chips",
+    "price": "面议",
+    "minOrder": "80箱起批",
+    "description": "鲜虾味十足，酥脆可口，老少皆宜的经典膨化零食。",
+    "features": ["鲜虾口味", "酥脆可口", "老少皆宜", "经济实惠"],
+    "images": ["images/products/chips.jpg"],
+    "isHot": false,
+    "isNew": false
+  },
+  {
+    "id": 8,
+    "name": "卫龙辣条大面筋",
+    "category": "spicy",
+    "price": "面议",
+    "minOrder": "100箱起批",
+    "description": "国民辣条品牌，甜辣口味，口感劲道，批发畅销款。",
+    "features": ["国民品牌", "甜辣口味", "畅销款", "品质稳定"],
+    "images": ["images/products/spicy.jpg"],
+    "isHot": true,
+    "isNew": false
+  },
+  {
+    "id": 9,
+    "name": "爆浆软糖",
+    "category": "jelly",
+    "price": "面议",
+    "minOrder": "50箱起批",
+    "description": "咬一口爆浆流心，果汁味浓郁，网红爆款软糖。",
+    "features": ["爆浆流心", "果汁味浓", "网红爆款", "多种口味"],
+    "images": ["images/products/jelly.jpg"],
+    "isHot": false,
+    "isNew": true
+  },
+  {
+    "id": 10,
+    "name": "零食大礼包年货版",
+    "category": "gift",
+    "price": "面议",
+    "minOrder": "20箱起批",
+    "description": "精选20款热销零食，精美年货包装，送礼自用两相宜。",
+    "features": ["20款零食", "年货包装", "送礼佳品", "超值组合"],
+    "images": ["images/products/gift.jpg"],
+    "isHot": true,
+    "isNew": false
+  }
+]

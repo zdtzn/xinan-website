@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>鑫安商贸 - 休闲零食批发 · 品质之选</title>
+  <meta name="description" content="鑫安商贸专注休闲零食批发，主营膨化食品、辣条、果冻、礼盒、怀旧零食、网红零食等。品质保证，价格优惠，支持全国配送。">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="home">
+
+  <!-- 导航栏 -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">鑫</div>
+        <span>鑫安商贸</span>
+      </a>
+
+      <div class="nav-links">
+        <a href="index.html" class="active">首页</a>
+        <a href="products.html">产品中心</a>
+        <a href="products.html?category=chips">膨化食品</a>
+        <a href="products.html?category=spicy">辣条类</a>
+        <a href="products.html?category=gift">礼盒专区</a>
+        <a href="#about">关于我们</a>
+        <a href="#contact">联系方式</a>
+      </div>
+
+      <div class="nav-contact">
+        <div class="nav-phone">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span class="phone-number">400-888-8888</span>
+        </div>
+        <a href="#contact" class="btn-primary">联系我们</a>
+      </div>
+
+      <button class="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Banner轮播 -->
+  <section class="hero">
+    <div class="banner-slider">
+      <div class="banner-slide">
+        <div class="banner-content">
+          <h1>夏日零食狂欢</h1>
+          <p>全场批发价低至3折起</p>
+          <a href="products.html" class="banner-btn">立即选购</a>
+        </div>
+      </div>
+      <div class="banner-slide">
+        <div class="banner-content">
+          <h1>网红新品首发</h1>
+          <p>2024爆款零食抢先拿货</p>
+          <a href="products.html?category=trending" class="banner-btn">查看新品</a>
+        </div>
+      </div>
+      <div class="banner-slide">
+        <div class="banner-content">
+          <h1>礼盒专区</h1>
+          <p>节日送礼首选 厂家直供</p>
+          <a href="products.html?category=gift" class="banner-btn">探索礼盒</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="banner-dots">
+      <div class="banner-dot active"></div>
+      <div class="banner-dot"></div>
+      <div class="banner-dot"></div>
+    </div>
+
+    <div class="banner-arrow prev">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <polyline points="15 18 9 12 15 6"/>
+      </svg>
+    </div>
+    <div class="banner-arrow next">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <polyline points="9 18 15 12 9 6"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- 产品分类入口 -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>产品分类</h2>
+        <p>精选六大品类，满足您的多样化需求</p>
+        <div class="divider"></div>
+      </div>
+      <div class="categories-grid" id="categories-grid">
+        <!-- 动态渲染 -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 热销产品 -->
+  <section class="section" style="background: var(--gray-50);">
+    <div class="container">
+      <div class="section-header">
+        <h2>热销产品</h2>
+        <p>最受欢迎的爆款零食，批发首选</p>
+        <div class="divider"></div>
+      </div>
+      <div class="products-grid" id="hot-products">
+        <!-- 动态渲染 -->
+      </div>
+      <div style="text-align: center; margin-top: 40px;">
+        <a href="products.html" class="btn-outline">查看全部产品</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 新品推荐 -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>新品推荐</h2>
+        <p>最新上市的网红爆款，抢先拿货</p>
+        <div class="divider"></div>
+      </div>
+      <div class="products-grid" id="new-products">
+        <!-- 动态渲染 -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 特色服务 -->
+  <section class="section" style="background: var(--gray-50);">
+    <div class="container">
+      <div class="section-header">
+        <h2>为什么选择我们</h2>
+        <p>十年行业经验，值得信赖的合作伙伴</p>
+        <div class="divider"></div>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">🏭</div>
+          <h3>厂家直供</h3>
+          <p>直接与200+品牌厂家合作，省去中间环节，价格更优惠</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">✅</div>
+          <h3>品质保证</h3>
+          <p>所有产品均经过严格质检，确保食品安全和品质稳定</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🚚</div>
+          <h3>全国配送</h3>
+          <p>覆盖全国的物流网络，快速发货，安全送达</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">💬</div>
+          <h3>专属服务</h3>
+          <p>一对一客户经理，提供专业的选品建议和售后服务</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于我们 -->
+  <section class="section about-section" id="about">
+    <div class="container">
+      <div class="about-content">
+        <div class="about-text">
+          <h3>关于鑫安商贸</h3>
+          <p>鑫安商贸成立于2015年，专注休闲零食批发领域十余年。我们与全国200+品牌建立战略合作，为客户提供膨化食品、辣条、果冻糖果、礼盒等全品类零食批发服务。</p>
+          <p>公司秉承"品质第一、客户至上"的经营理念，致力于为广大经销商、零售商提供最优质的零食产品和最贴心的服务。</p>
+          <div class="about-stats">
+            <div class="stat-item">
+              <div class="stat-number">10+</div>
+              <div class="stat-label">年行业经验</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">200+</div>
+              <div class="stat-label">合作品牌</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">5000+</div>
+              <div class="stat-label">服务客户</div>
+            </div>
+          </div>
+        </div>
+        <div class="about-image">
+          🏢
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系方式 -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <h2 style="color: var(--white);">联系我们</h2>
+        <p style="color: var(--gray-400);">期待与您合作，共创美好未来</p>
+        <div class="divider"></div>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+          </div>
+          <div class="contact-info">
+            <h4>电话咨询</h4>
+            <p class="phone-number">400-888-8888</p>
+            <p>工作时间：9:00-18:00</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+            </svg>
+          </div>
+          <div class="contact-info">
+            <h4>微信咨询</h4>
+            <p class="wechat-id">xinan_trade</p>
+            <p>扫码添加微信获取报价</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+          </div>
+          <div class="contact-info">
+            <h4>公司地址</h4>
+            <p class="address-text">广东省广州市白云区食品批发市场A区88号</p>
+          </div>
+        </div>
+      </div>
+      <div class="qrcode-box" style="margin-top: 40px;">
+        <div class="modal-qrcode" style="margin: 0 auto 15px; background: var(--white); padding: 10px; border-radius: var(--radius);">📱</div>
+        <p>微信扫码联系我们</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 页脚 -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2024 鑫安商贸 版权所有 | 专注休闲零食批发</p>
+    </div>
+  </footer>
+
+  <!-- 微信弹窗 -->
+  <div class="modal-overlay" id="wechat-modal">
+    <div class="modal">
+      <button class="modal-close">&times;</button>
+      <h3>微信咨询批发价</h3>
+      <p>扫描二维码添加微信，获取最新批发报价</p>
+      <div class="modal-qrcode">📱</div>
+      <p class="modal-tip">微信号：xinan_trade</p>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
